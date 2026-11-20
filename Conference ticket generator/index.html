@@ -6,43 +6,57 @@
     <meta name="author" content="Adeno">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/style.css">
-    <script src="JS/main.js"></script>
+    <script src="JS/main.js" defer></script>
 </head>
 
 <body>
     <!--INTRO-->
     <div id="headerIntro">
-        <h1>Your journey to coding conference start here!</h1>
+        <h1 id="title">Your journey to coding conference start here!</h1>
         <p>secure your spot at next year biggest tech conference</p>
     </div>
 
     <br>
     <!--FORM-->
     <form>
-        <section>
+        <section id="imageContainer">
             <label for="avatarImage">Upload avatar image:</label>
-            <input id="avatarImage">
+            <div id="imageDiv">
+                <img id="avatarImage" src="IMG/riccio.png" alt="avatarImage">
+            </div>
+
         </section>
 
         <section>
             <label for="fullName">Full name:</label>
-            <input id="fullName">
+            <input id="fullName" type="text" placeholder="Mingo Rossi">
         </section>
 
         <section>
             <label for="email">Email:</label>
-            <input type="email" id="email">
+            <input id="email" type="email" placeholder="example@mail.com">
         </section>
 
         <section>
             <label for="gitName">Github name:</label>
-            <input id="gitName">
+            <input id="gitName" type="text">
         </section>
 
-        <button>Submit</button>
-
-
+        <button id="bottone" type="button">Generate ticket</button>
     </form>
+
+
+    <div id="ticket">
+        <div id="leftSideTicket">
+            <img src="IMG/riccio.png" alt="userImage" id="userImageTicket">
+        </div>
+
+        <div id="rightSideTicket">
+            <p id="nameTicket">-</p>
+            <p id="emailTicket">-</p>
+            <p id="gitNameTicket">-</p>
+        </div>
+    </div>
 
 </body>
 

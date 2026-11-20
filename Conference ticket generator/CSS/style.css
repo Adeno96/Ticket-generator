@@ -18,21 +18,39 @@ form {
 }
 
 /*----CSS LABEL&INPUT-----*/
+
+img {
+    border: 1px solid red;
+    border-radius: 50%;
+    max-width: 100px;
+}
+
+#imageDiv {
+    border: 1px solid gray;
+}
+
+#imageDiv img {
+    display: block;
+    margin: auto;
+}
+
 section {
-    border: 2px solid red;
+    /* border: 2px solid red; */
     width: 100%;
 
     margin-bottom: 20px;
 }
 
 section label {
-    border: 2px solid green;
+    /* border: 2px solid green; */
     display: block;
     padding: 5px
 }
 
 section input {
-    padding: 5px;
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 8px;
     width: 100%;
 }
 
@@ -46,7 +64,77 @@ button {
     display: block;
     margin: 10px auto;
 }
+
 button:hover {
     background-color: brown;
     color: white;
 }
+
+/*--------- TICKET ---------*/
+#ticket {
+    background-color: rgb(241, 198, 241);
+    border: 2px solid purple;
+    border-radius: 8px;
+    max-width: 400px;
+    min-height: 120px;
+    align-content: center;
+
+    /* display: none; */
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+
+#leftSideTicket {
+    border: 1px solid blue;
+    width: 30%;
+
+    display: inline-block;
+    /*cosi non occupiamo l'intera riga, ridurre il width soltanto non basta*/
+}
+
+#rightSideTicket {
+    border: 1px solid blue;
+    width: 70%;
+
+    display: inline-block;
+}
+
+#userImageTicket {
+    border: 1px solid red;
+    border-radius: 50%;
+    max-width: 100px;
+
+    display: block;
+    margin: auto;
+}
+
+#nameTicket {
+    border: 1px solid purple;
+    border-radius: 5px;
+
+    margin-bottom: 5px;
+    padding: 5px;
+}
+
+#emailTicket {
+    border: 1px solid purple;
+    border-radius: 5px;
+
+    margin-bottom: 5px;
+    padding: 5px;
+}
+
+#gitNameTicket {
+    border: 1px solid purple;
+    border-radius: 5px;
+
+    padding: 5px;
+}
+
+/*
+- comprendere come mai mettendo un valore nelle caselle del ticket il div che le contiene va a capo;
+
+- come utilizzare sia display:none e display: flex nel ticket (si potrebbe creare un altro div esterno solo per la funzione display:none ?
+
+*/
