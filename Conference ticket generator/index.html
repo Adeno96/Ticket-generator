@@ -18,7 +18,7 @@
 
     <br>
     <!--FORM-->
-    <form>
+    <form id="form">
         <section id="imageContainer">
             <label for="avatarImage">Upload avatar image:</label>
             <div id="imageDiv">
@@ -30,33 +30,38 @@
         <section>
             <label for="fullName">Full name:</label>
             <input id="fullName" type="text" placeholder="Mingo Rossi">
+            <p class="errorMsg">input non compiled correctly</p>
         </section>
 
         <section>
             <label for="email">Email:</label>
             <input id="email" type="email" placeholder="example@mail.com">
+            <p class="errorMsg">input not compiled correctly</p>
         </section>
 
         <section>
             <label for="gitName">Github name:</label>
             <input id="gitName" type="text">
+            <p class="errorMsg">input non compiled correctly</p>
         </section>
 
         <button id="bottone" type="button">Generate ticket</button>
     </form>
 
+    <div id="hideTicket">
+        <div id="ticket">
+            <div id="leftSideTicket">
+                <img src="IMG/riccio.png" alt="userImage" id="userImageTicket">
+            </div>
 
-    <div id="ticket">
-        <div id="leftSideTicket">
-            <img src="IMG/riccio.png" alt="userImage" id="userImageTicket">
-        </div>
-
-        <div id="rightSideTicket">
-            <p id="nameTicket">-</p>
-            <p id="emailTicket">-</p>
-            <p id="gitNameTicket">-</p>
+            <div id="rightSideTicket">
+                <p id="nameTicket">-</p>
+                <p id="emailTicket">-</p>
+                <p id="gitNameTicket">-</p>
+            </div>
         </div>
     </div>
+
 
 </body>
 

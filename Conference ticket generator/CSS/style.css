@@ -5,22 +5,30 @@
 }
 
 #headerIntro {
-    border: 1px solid royalblue;
     margin: auto;
     max-width: 650px;
     text-align: center;
 }
 
 form {
-    border: 2px solid purple;
+    border: 5px double white;
+    border-radius: 10px;
     max-width: 400px;
     margin: auto;
+}
+
+/*-----PERSONALIZZAZIONE PAGINA GENERALI-----*/
+body {
+    background-color: rgb(37, 37, 37);
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 /*----CSS LABEL&INPUT-----*/
 
 img {
-    border: 1px solid red;
+    border: 1px solid white;
     border-radius: 50%;
     max-width: 100px;
 }
@@ -48,11 +56,16 @@ section label {
 }
 
 section input {
-    border: 2px solid gray;
+    border: 2px solid white;
+    background-color: rgba(129, 115, 124, 0.263);
     border-radius: 5px;
     padding: 8px;
     width: 100%;
 }
+
+/* section input:hover {
+    border: 3px solid purple;
+} */
 
 button {
     border: 2px solid brown;
@@ -71,6 +84,10 @@ button:hover {
 }
 
 /*--------- TICKET ---------*/
+#hideTicket {
+    display: none;
+}
+
 #ticket {
     background-color: rgb(241, 198, 241);
     border: 2px solid purple;
@@ -79,14 +96,13 @@ button:hover {
     min-height: 120px;
     align-content: center;
 
-    /* display: none; */
     margin: auto;
     display: flex;
     align-items: center;
 }
 
 #leftSideTicket {
-    border: 1px solid blue;
+    border: 1px solid green;
     width: 30%;
 
     display: inline-block;
@@ -94,7 +110,7 @@ button:hover {
 }
 
 #rightSideTicket {
-    border: 1px solid blue;
+    border: 1px solid yellow;
     width: 70%;
 
     display: inline-block;
@@ -138,3 +154,21 @@ button:hover {
 - come utilizzare sia display:none e display: flex nel ticket (si potrebbe creare un altro div esterno solo per la funzione display:none ?
 
 */
+
+/*------- GESTIONE ERRORI --------*/
+.errorMsg {
+    color: red;
+    display: none;
+}
+
+.fullNameError {
+    border: 1px solid red;
+}
+
+.emailError {
+    border: 1px solid red;
+}
+
+.gitName {
+    border: 1px solid red;
+}
