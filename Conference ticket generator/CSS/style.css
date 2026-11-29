@@ -11,15 +11,16 @@
 }
 
 form {
-    border: 5px double white;
+    border: 3px solid gray;
     border-radius: 10px;
     max-width: 400px;
     margin: auto;
+    padding: 8px;
 }
 
 /*-----PERSONALIZZAZIONE PAGINA GENERALI-----*/
 body {
-    background-color: rgb(37, 37, 37);
+    background-color: #002147;
     color: white;
 
     font-family: Arial, Helvetica, sans-serif;
@@ -34,7 +35,7 @@ img {
 }
 
 #imageDiv {
-    border: 1px solid gray;
+    border: 2px dotted gray;
 }
 
 #imageDiv img {
@@ -43,44 +44,39 @@ img {
 }
 
 section {
-    /* border: 2px solid red; */
     width: 100%;
 
     margin-bottom: 20px;
 }
 
 section label {
-    /* border: 2px solid green; */
     display: block;
     padding: 5px
 }
 
 section input {
-    border: 2px solid white;
+    border: 2px solid gray;
     background-color: rgba(129, 115, 124, 0.263);
     border-radius: 5px;
     padding: 8px;
     width: 100%;
 }
 
-/* section input:hover {
-    border: 3px solid purple;
-} */
-
 button {
-    border: 2px solid brown;
+    border: 2px solid white;
     border-radius: 5px;
-    background-color: papayawhip;
-    width: 100px;
-    padding: 5px;
+    background-color: brown;
+    color: white;
+    width: 100%;
+    padding: 8px;
 
-    display: block;
+    display: inline-block;
     margin: 10px auto;
 }
 
 button:hover {
-    background-color: brown;
-    color: white;
+    background-color: papayawhip;
+    color: brown;
 }
 
 /*--------- TICKET ---------*/
@@ -89,8 +85,8 @@ button:hover {
 }
 
 #ticket {
-    background-color: rgb(241, 198, 241);
-    border: 2px solid purple;
+    background-color: #002147;
+    border: 2px solid brown;
     border-radius: 8px;
     max-width: 400px;
     min-height: 120px;
@@ -102,7 +98,7 @@ button:hover {
 }
 
 #leftSideTicket {
-    border: 1px solid green;
+    /* border: 1px solid green; */
     width: 30%;
 
     display: inline-block;
@@ -110,14 +106,13 @@ button:hover {
 }
 
 #rightSideTicket {
-    border: 1px solid yellow;
+    /* border: 1px solid gray; */
     width: 70%;
-
     display: inline-block;
 }
 
 #userImageTicket {
-    border: 1px solid red;
+    border: 1px solid gray;
     border-radius: 50%;
     max-width: 100px;
 
@@ -126,25 +121,25 @@ button:hover {
 }
 
 #nameTicket {
-    border: 1px solid purple;
+    border: 1px solid gray;
     border-radius: 5px;
-
+    background-color: rgba(129, 115, 124, 0.263);
     margin-bottom: 5px;
     padding: 5px;
 }
 
 #emailTicket {
-    border: 1px solid purple;
+    border: 1px solid gray;
     border-radius: 5px;
-
+    background-color: rgba(129, 115, 124, 0.263);
     margin-bottom: 5px;
     padding: 5px;
 }
 
 #gitNameTicket {
-    border: 1px solid purple;
+    border: 1px solid gray;
     border-radius: 5px;
-
+    background-color: rgba(129, 115, 124, 0.263);
     padding: 5px;
 }
 
